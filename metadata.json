@@ -1,0 +1,6 @@
+{
+  "name": "CineAI",
+  "description": "Sistem Manajemen Bioskop modern dengan rekomendasi asisten film Google Gemini AI, visual denah kursi kaca, dan panel kontrol admin.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

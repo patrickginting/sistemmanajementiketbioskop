@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CineAi_PPT</title>
+    <script>
+      // Early robust safeguard to permit setting on window.fetch if platform's window.fetch is a getter-only properties object
+      try {
+        if (typeof window !== 'undefined') {
+          let currentFetch = window.fetch;
+          Object.defineProperty(window, 'fetch', {
+            get() {
+              return currentFetch;
+            },
+            set(v) {
+              currentFetch = v;
+            },
+            configurable: true,
+          });
+        }
+      } catch (e) {
+        console.warn('Failed to define fetch safetynet:', e);
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>
+
